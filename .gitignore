@@ -1,0 +1,62 @@
+# 看海量化回测平台（开源版）Git 忽略规则
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+*.egg-info/
+.venv/
+venv/
+env/
+
+# ===== 打包产物 =====
+build/
+dist/
+Output/
+*.zip
+*.7z
+
+# ===== 运行时产生的文件 =====
+logs/
+*.log
+backtest_results/
+temp/
+tmp/
+configs/temp_*.kh
+configs/_tmp_*.kh
+strategies/_tmp_*.kh
+
+# ===== 行情数据库与缓存（数据由用户自己下载，不入库） =====
+*.db
+*.db-journal
+*.db.wal
+*.duckdb
+*.parquet
+data/cache/
+data/download/
+
+# ===== 编辑器与系统文件 =====
+.vscode/
+.idea/
+*.code-workspace
+*.swp
+*~
+Thumbs.db
+Desktop.ini
+desktop.ini
+.DS_Store
+
+# ===== 凭据（绝不提交） =====
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.pfx
+secrets.json
+api_keys.txt
+
+# 旧版本运行时生成的股票列表快照
+data/stock_list/stock_list_*.csv

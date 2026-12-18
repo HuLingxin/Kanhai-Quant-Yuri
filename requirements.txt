@@ -1,0 +1,4 @@
+# Kanhai Quant（Yuri版）源码运行依赖（Python 3.12，Windows 10/11 64 位）
+# 非原创修改版，基于 khscience/OSkhQuant
+# 精确版本见 requirements.lock：发布和测试用的就是这组版本。打包另需 requirements-build.lock。
+-r requirements.lock
