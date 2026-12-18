@@ -147,10 +147,11 @@ def khHandlebar(data):
 
 系统要求：**Windows 10 / 11 64 位**。
 
-> **Yuri版说明**：本仓库目前以源代码形式发布；如本仓库 Releases 提供了构建文件，以发布页为准。下表中的安装包和 Gitee 链接均指向**原项目**，不是 Yuri 修改版的安装包。
+> **Yuri版说明**：源码在 `main` 分支；Windows 安装包在 [本仓库 Releases](https://github.com/HuLingxin/Kanhai-Quant-Yuri/releases) 下载。下表中的原项目安装包和 Gitee 链接仍指向**原项目**，不是 Yuri 修改版的安装包。
 
 | 下载渠道 | 说明 |
 | :--- | :--- |
+| **[Yuri版 Windows 安装包](https://github.com/HuLingxin/Kanhai-Quant-Yuri/releases/download/v2.3.0/KanhaiQuantYuri_Setup_V2.3.0.exe)** | 下载 `KanhaiQuantYuri_Setup_V2.3.0.exe`；同页附 `SHA256SUMS.txt`。沿用原版 AppId，可覆盖升级原 khQuantOS 2.2.0 |
 | **[原项目 GitHub Releases](https://github.com/khscience/OSkhQuant/releases/latest)** | 原项目下载 `khQuantOS_Setup_V2.x.x.exe`（同页附有 `SHA256SUMS.txt`） |
 | **[原项目 Gitee 发行版](https://gitee.com/mrkanhai/oskhquant/releases)** | 原项目国内镜像 |
 | **[原项目 Gitee 仓库](https://gitee.com/mrkanhai/oskhquant)** | 原项目国内代码镜像仓库 |
